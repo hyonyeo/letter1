@@ -1,0 +1,96 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: serif;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 60px;
+}
+
+
+h2 {
+    font-size: 28px;
+    text-align: center;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+
+.song {
+    width: 85%;
+    margin: 100px auto;
+    padding: 30px;
+}
+
+
+ul {
+    padding: 0;
+}
+
+
+.song li {
+    font-size: 17px;
+    line-height: 2.5;
+    list-style: none;
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+
+.song li:nth-child(3n) {
+    font-size: 23px;
+    transform: rotate(-5deg);
+    margin-left: 25px;
+}
+
+.song li:nth-child(3n+1) {
+    font-size: 15px;
+    transform: rotate(3deg);
+    margin-left: 5px;
+}
+
+.song li:nth-child(3n+2) {
+    font-size: 19px;
+    transform: rotate(-2deg);
+    margin-left: 35px;
+}
+
+
+
+.apple {
+    transform: rotate(-1deg);
+    margin-left: 5%;
+}
+
+.pretty {
+    transform: rotate(1deg);
+    margin-left: 10%;
+}
+
+
+.style {
+    margin-left: 3%;
+    transform: rotate(-1deg);
+}
+
+
+.apple li:nth-child(3n) {
+    margin-left: 70px;
+    transform: rotate(2deg);
+}
+
+
+.pretty li:nth-child(3n) {
+    margin-left: 10px;
+    transform: rotate(-2deg);
+}
